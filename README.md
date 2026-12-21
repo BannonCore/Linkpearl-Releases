@@ -10,6 +10,10 @@ Linkpearl connects your phone’s browser to your running game. Read tells, foll
 
 > This unofficial plugin is unaffiliated with Square Enix. [Square Enix prohibits third-party tools](https://na.finalfantasyxiv.com/lodestone/topics/detail/36c4d699763603fadd2e61482b0c5d56cb2e4547) and using them can put your account at risk. Only install plugins from sources you trust.
 
+**[Read the beginner’s guide (PDF)](Linkpearl-Beginners-Guide.pdf)** · [Download the PDF](https://raw.githubusercontent.com/BannonCore/Linkpearl-Releases/main/Linkpearl-Beginners-Guide.pdf)
+
+Start on page 2 for installation or page 3 for pairing. If Windows says **Access is denied**, go to page 6. If Linkpearl says **Listening** but your phone cannot connect, see page 7.
+
 ## Install from Dalamud
 
 1. Open `/xlsettings` → **Experimental** → **Custom Plugin Repositories**.
@@ -23,7 +27,7 @@ https://github.com/BannonCore/Linkpearl-Releases/releases/latest/download/repo.j
 4. Type `/linkpearl` to open Bannon’s Counter. Choose the PC address on your trusted home network and start pairing.
 5. Scan the QR on your phone. Tap **Request approval on PC** and compare all six digits before approving.
 
-[Download the illustrated setup guide](https://raw.githubusercontent.com/BannonCore/Linkpearl-Releases/main/Linkpearl-Setup.html) · [Release notes](https://github.com/BannonCore/Linkpearl-Releases/releases/latest)
+[Installation and chat guide (PDF)](Linkpearl-Beginners-Guide.pdf) · [Release notes](https://github.com/BannonCore/Linkpearl-Releases/releases/latest)
 
 If you used a development build, back up your settings and disable the development copy before installing here. Keep the repository enabled for future updates. Your Dalamud update settings determine when updates install.
 
